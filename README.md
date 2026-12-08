@@ -1,124 +1,112 @@
-<div align="center">
+<a href="https://www.meettimbadiya.dev">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
+    <img alt="Meet Timbadiya — Software Engineer and Creative Technologist" src="assets/banner-dark.svg" width="100%">
+  </picture>
+</a>
 
-<img src="assets/hero-banner.svg" width="100%" alt="Meet Timbadiya — Software Engineer and Creative Technologist" />
+<p align="center">
+  I turn ideas into things that work in real life — software, intelligent systems and creative technology.
+</p>
 
-<br/>
+<p align="center">
+  <a href="https://www.meettimbadiya.dev"><b>Portfolio</b></a> &nbsp;·&nbsp;
+  <a href="https://github.com/meettimbadiya7311"><b>GitHub</b></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/meet-t-6b9400377/"><b>LinkedIn</b></a> &nbsp;·&nbsp;
+  <a href="https://www.instagram.com/mr.meet_timbadiya/"><b>Instagram</b></a> &nbsp;·&nbsp;
+  <a href="mailto:meet.dev.contect@gmail.com"><b>Email</b></a>
+</p>
 
-<a href="https://meettimbadiya.dev"><img src="https://img.shields.io/badge/Portfolio-meettimbadiya.dev-34d399?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/meet-t-6b9400377/"><img src="https://img.shields.io/badge/LinkedIn-Connect-18201d?style=for-the-badge&logo=linkedin&logoColor=34d399" alt="LinkedIn" /></a>
-<a href="https://github.com/meettimbadiya7311"><img src="https://img.shields.io/badge/GitHub-Follow-18201d?style=for-the-badge&logo=github&logoColor=34d399" alt="GitHub" /></a>
+<br>
 
-<br/><br/>
+### `01` &nbsp;About
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=850&color=34D399&center=true&vCenter=true&width=650&lines=Software+Engineering+Student;Java+%7C+Python+%7C+MySQL;Building+practical+software;Exploring+AI%2C+IoT+%26+creative+technology" alt="Typing introduction" />
+I'm Meet Timbadiya, a Computer Science & Engineering student interested in building practical software and engineering solutions. I work across application development, databases, AI exploration, IoT and digital electronics — with a focus on learning by building.
 
-</div>
+- **Currently exploring:** Java, Python, MySQL, AI and connected systems.
+- **Build philosophy:** good ideas should work in real life.
+- **Based in:** Gujarat, India.
+- **Portfolio:** [www.meettimbadiya.dev](https://www.meettimbadiya.dev)
 
----
+<br>
 
-## `whoami`
-
-```text
-Meet Timbadiya
-Computer Science & Engineering student
-Interested in building useful software and engineering systems.
-```
-
-I enjoy taking ideas from concept to working prototypes — from Java applications and database-backed tools to electronics and intelligent systems. I value practical problem-solving, thoughtful design, and learning by building.
-
-- 🔭 Building and improving practical software projects.
-- 🌱 Learning: software engineering, Python, databases, AI and connected systems.
-- 🧪 Interested in: Java, IoT, digital electronics and product development.
-- 🌐 Portfolio: **[meettimbadiya.dev](https://meettimbadiya.dev)**
-
-## `featured_projects`
+### `02` &nbsp;Selected work
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>📚 LearnovaX</h3>
-      <p>A Java SE digital learning companion concept with student registration, learning resources and quizzes.</p>
-      <sub>Java · Console Application · OOP</sub>
+      <b>Coinova</b><br>
+      A Java and MySQL personal finance management application concept for organizing income, expenses and financial activity.<br>
+      <sub>Java · JDBC · MySQL</sub>
     </td>
     <td width="50%" valign="top">
-      <h3>💰 Coinova</h3>
-      <p>A personal finance management project focused on organizing income, expenses and financial activity.</p>
-      <sub>Java · MySQL · JDBC</sub>
+      <b>LearnovaX</b><br>
+      A Java SE digital learning companion with student registration, subject pathways, learning resources and quizzes.<br>
+      <sub>Java · OOP · Console Application</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🩺 Dr. Circuit</h3>
-      <p>An engineering project concept for universal digital IC testing and fault diagnosis.</p>
+      <b>Dr. Circuit</b><br>
+      Universal digital IC testing and fault diagnosis system — an engineering project focused on making circuit testing more accessible.<br>
       <sub>Digital Electronics · Hardware · Testing</sub>
     </td>
     <td width="50%" valign="top">
-      <h3>🔋 ENERIX</h3>
-      <p>A battery dual-slope charge and discharge monitoring project concept, designed without a microcontroller.</p>
+      <b>ENERIX</b><br>
+      Smart dual-slope battery charge and discharge monitoring system, designed around an analog approach without a microcontroller.<br>
       <sub>Analog Electronics · Battery Monitoring</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b>SpectraThreat</b><br>
+      IoT security project exploring frequency replay attack detection and defensive alerting for connected devices.<br>
+      <sub>ESP32 · CC1101 · IoT Security</sub>
+    </td>
+    <td width="50%" valign="top">
+      <b>More experiments</b><br>
+      I keep exploring software, electronics and creative technology. Visit my portfolio for the latest work and project updates.<br>
+      <sub><a href="https://www.meettimbadiya.dev">Explore portfolio ↗</a></sub>
     </td>
   </tr>
 </table>
 
-> Project cards describe project goals and concepts. Add repository links when the corresponding public repositories are ready.
+<br>
 
-## `toolkit`
+### `03` &nbsp;Stack
 
-<div align="center">
+<p>
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=java,python,mysql,html,css,js&theme=dark" alt="Java, Python, MySQL, HTML, CSS and JavaScript"></a><br>
+  <sub><b>Build</b> · Java · Python · MySQL · HTML · CSS · JavaScript</sub>
+</p>
+<p>
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=git,github,vscode,arduino,figma,vercel&theme=dark" alt="Git, GitHub, VS Code, Arduino, Figma and Vercel"></a><br>
+  <sub><b>Tools &amp; making</b> · Git · GitHub · VS Code · Arduino · Figma · Vercel</sub>
+</p>
 
-<img src="https://skillicons.dev/icons?i=java,python,mysql,html,css,js,git,github,vscode,arduino&perline=5" alt="Technology icons" />
+<br>
 
-</div>
-
-## `github_activity`
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=meettimbadiya7311&show_icons=true&hide_border=true&bg_color=0f1412&title_color=34d399&icon_color=34d399&text_color=f1f5f3&rank_icon=github" alt="GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=meettimbadiya7311&layout=compact&hide_border=true&bg_color=0f1412&title_color=34d399&text_color=f1f5f3" alt="Most used languages" />
-
-<br/><br/>
-
-<img src="https://streak-stats.demolab.com?user=meettimbadiya7311&hide_border=true&background=0F1412&ring=34D399&fire=FB923C&currStreakLabel=34D399&sideLabels=F1F5F3&currStreakNum=F1F5F3&sideNums=F1F5F3&dates=9CA3AF" alt="GitHub contribution streak" />
-
-</div>
-
-## `contribution_graph`
-
-<div align="center">
+### `04` &nbsp;Activity
 
 <picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/meettimbadiya7311/meettimbadiya7311/output/github-contribution-grid-snake-dark.svg"
-  />
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/meettimbadiya7311/meettimbadiya7311/output/github-contribution-grid-snake.svg"
-  />
-  <img
-    alt="GitHub Contribution Snake"
-    src="https://raw.githubusercontent.com/meettimbadiya7311/meettimbadiya7311/output/github-contribution-grid-snake.svg"
-    width="100%"
-  />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/activity-light.svg">
+  <img alt="GitHub contributions over the last 12 months, animated with a contribution snake" src="assets/activity-dark.svg" width="100%">
 </picture>
 
-</div>
+<p align="center"><i>One more idea. One more iteration.</i></p>
 
-## `connect`
+<br>
 
-<div align="center">
+### `05` &nbsp;Find me
 
-**Have an interesting idea or opportunity? Let's connect.**
+<p align="center">
+  <a href="https://www.meettimbadiya.dev">meettimbadiya.dev</a> &nbsp;·&nbsp;
+  <a href="https://github.com/meettimbadiya7311">GitHub</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/meet-t-6b9400377/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://www.instagram.com/mr.meet_timbadiya/">Instagram</a> &nbsp;·&nbsp;
+  <a href="mailto:meet.dev.contect@gmail.com">meet.dev.contect@gmail.com</a>
+</p>
 
-<a href="https://meettimbadiya.dev">WEBSITE</a> ·
-<a href="https://www.linkedin.com/in/meet-t-6b9400377/">LINKEDIN</a> ·
-<a href="mailto:hello@meettimbadiya.dev">EMAIL</a>
-
-<br/><br/>
-
-<img src="assets/footer-wave.svg" width="100%" alt="" />
-
-<sub>Designed with curiosity and built one commit at a time.</sub>
-
-</div>
+<p align="center"><sub>Designed to feel like my portfolio. Built to keep evolving.</sub></p>

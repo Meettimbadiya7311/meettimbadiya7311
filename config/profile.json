@@ -1,28 +1,25 @@
 {
   "name": "Meet Timbadiya",
-  "github_username": "meettimbadiya7311",
-  "website": "https://meettimbadiya.dev",
+  "username": "meettimbadiya7311",
+  "headline": "Software Engineer & Creative Technologist",
+  "website": "https://www.meettimbadiya.dev",
+  "github": "https://github.com/meettimbadiya7311",
   "linkedin": "https://www.linkedin.com/in/meet-t-6b9400377/",
-  "headline": "Software Engineering Student | Creative Technologist",
-  "focus": [
-    "Java",
-    "Python",
-    "MySQL",
-    "AI",
-    "IoT",
-    "Digital Electronics"
-  ],
+  "instagram": "https://www.instagram.com/mr.meet_timbadiya/",
+  "email": "meet.dev.contect@gmail.com",
   "theme": {
-    "background": "#0f1412",
-    "surface": "#18201d",
+    "dark_background": "#0f1412",
+    "dark_surface": "#18201d",
+    "light_background": "#f1f5f3",
     "text": "#f1f5f3",
     "accent": "#34d399",
     "secondary_accent": "#fb923c"
   },
-  "featured_projects": [
-    "LearnovaX",
+  "projects": [
     "Coinova",
+    "LearnovaX",
     "Dr. Circuit",
-    "ENERIX"
+    "ENERIX",
+    "SpectraThreat"
   ]
 }
