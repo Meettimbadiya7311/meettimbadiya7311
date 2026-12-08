@@ -7,106 +7,100 @@
 </a>
 
 <p align="center">
-  I turn ideas into things that work in real life — software, intelligent systems and creative technology.
+  I turn ideas into working software — from web experiences and data-driven applications
+  to AI concepts and hardware-focused engineering projects.
+</p>
+
+<p align="center">
+  <b>BE Computer Science & Engineering</b> · L.J. Institute of Engineering and Technology · Gujarat, India
 </p>
 
 <p align="center">
   <a href="https://www.meettimbadiya.dev"><b>Portfolio</b></a> &nbsp;·&nbsp;
   <a href="https://github.com/meettimbadiya7311"><b>GitHub</b></a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/meet-t-6b9400377/"><b>LinkedIn</b></a> &nbsp;·&nbsp;
-  <a href="https://www.instagram.com/mr.meet_timbadiya/"><b>Instagram</b></a> &nbsp;·&nbsp;
   <a href="mailto:meet.dev.contect@gmail.com"><b>Email</b></a>
 </p>
 
-<br>
+---
 
-### `01` &nbsp;About
+### `01` &nbsp;What I build
 
-I'm Meet Timbadiya, a Computer Science & Engineering student interested in building practical software and engineering solutions. I work across application development, databases, AI exploration, IoT and digital electronics — with a focus on learning by building.
+- **Software & Web Development** — responsive interfaces, application logic, and practical digital products.
+- **AI & Data Analytics** — exploring intelligent workflows, data analysis, and useful automation.
+- **IoT & Embedded Systems** — connecting hardware, sensors, communication modules, and software.
+- **Engineering Projects** — translating academic concepts into demonstrable prototypes.
 
-- **Currently exploring:** Java, Python, MySQL, AI and connected systems.
-- **Build philosophy:** good ideas should work in real life.
-- **Based in:** Gujarat, India.
-- **Portfolio:** [www.meettimbadiya.dev](https://www.meettimbadiya.dev)
-
-<br>
-
-### `02` &nbsp;Selected work
+### `02` &nbsp;Selected projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <b>Coinova</b><br>
-      A Java and MySQL personal finance management application concept for organizing income, expenses and financial activity.<br>
-      <sub>Java · JDBC · MySQL</sub>
+      <b>Dr. Circuit</b><br>
+      An affordable digital IC tester concept for engineering labs, focused on testing and fault diagnosis of digital integrated circuits.
+      <br><sub>Digital Electronics · IC Testing · Hardware</sub>
     </td>
     <td width="50%" valign="top">
-      <b>LearnovaX</b><br>
-      A Java SE digital learning companion with student registration, subject pathways, learning resources and quizzes.<br>
-      <sub>Java · OOP · Console Application</sub>
+      <b>ENERIX</b><br>
+      Smart dual-slope battery charge and discharge monitoring system, designed around an analogue approach without a microcontroller.
+      <br><sub>Analog Electronics · Battery Monitoring</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <b>Dr. Circuit</b><br>
-      Universal digital IC testing and fault diagnosis system — an engineering project focused on making circuit testing more accessible.<br>
-      <sub>Digital Electronics · Hardware · Testing</sub>
+      <b>LearnovaX</b><br>
+      A Java SE digital learning companion with student registration, level-based learning, lessons, notes, mind maps, and quizzes.
+      <br><sub>Java · OOP · Console Application</sub>
     </td>
     <td width="50%" valign="top">
-      <b>ENERIX</b><br>
-      Smart dual-slope battery charge and discharge monitoring system, designed around an analog approach without a microcontroller.<br>
-      <sub>Analog Electronics · Battery Monitoring</sub>
+      <b>Coinova</b><br>
+      A software project in the personal project portfolio. Visit its repository for the current implementation and documentation.
+      <br><sub>Software Development</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <b>SpectraThreat</b><br>
-      IoT security project exploring frequency replay attack detection and defensive alerting for connected devices.<br>
-      <sub>ESP32 · CC1101 · IoT Security</sub>
+      An IoT security prototype exploring frequency replay-attack detection, alerting, and device protection.
+      <br><sub>ESP32 · CC1101 · IoT Security</sub>
     </td>
     <td width="50%" valign="top">
-      <b>More experiments</b><br>
-      I keep exploring software, electronics and creative technology. Visit my portfolio for the latest work and project updates.<br>
-      <sub><a href="https://www.meettimbadiya.dev">Explore portfolio ↗</a></sub>
+      <b>WORNA</b><br>
+      An interactive story-game concept with an open world and character-driven experiences.
+      <br><sub>Game Development · Interactive Storytelling</sub>
     </td>
   </tr>
 </table>
 
-<br>
+<sub>Project summaries are based on the project details available for this profile. Update each entry as its implementation evolves.</sub>
 
-### `03` &nbsp;Stack
+### `03` &nbsp;Technology interests
 
 <p>
-  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=java,python,mysql,html,css,js&theme=dark" alt="Java, Python, MySQL, HTML, CSS and JavaScript"></a><br>
-  <sub><b>Build</b> · Java · Python · MySQL · HTML · CSS · JavaScript</sub>
-</p>
-<p>
-  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=git,github,vscode,arduino,figma,vercel&theme=dark" alt="Git, GitHub, VS Code, Arduino, Figma and Vercel"></a><br>
-  <sub><b>Tools &amp; making</b> · Git · GitHub · VS Code · Arduino · Figma · Vercel</sub>
+  <img src="https://skillicons.dev/icons?i=java,python,js,html,css,react,nodejs,mysql,git,github,vscode,arduino&theme=dark" alt="Technology icons">
 </p>
 
-<br>
+**Programming:** Java · Python · JavaScript  
+**Web:** HTML · CSS · React · Node.js  
+**Data & Tools:** MySQL · Git · GitHub · VS Code  
+**Hardware:** Arduino · ESP32 · Digital Electronics · IoT
 
-### `04` &nbsp;Activity
+### `04` &nbsp;GitHub activity
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/activity-light.svg">
-  <img alt="GitHub contributions over the last 12 months, animated with a contribution snake" src="assets/activity-dark.svg" width="100%">
+  <img alt="GitHub contributions over the last 12 months, animated snake activity graph" src="assets/activity-dark.svg" width="100%">
 </picture>
 
-<p align="center"><i>One more idea. One more iteration.</i></p>
+<p align="center"><i>One commit, one experiment, one step forward.</i></p>
 
-<br>
-
-### `05` &nbsp;Find me
+### `05` &nbsp;Connect
 
 <p align="center">
-  <a href="https://www.meettimbadiya.dev">meettimbadiya.dev</a> &nbsp;·&nbsp;
-  <a href="https://github.com/meettimbadiya7311">GitHub</a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/meet-t-6b9400377/">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="https://www.instagram.com/mr.meet_timbadiya/">Instagram</a> &nbsp;·&nbsp;
-  <a href="mailto:meet.dev.contect@gmail.com">meet.dev.contect@gmail.com</a>
+  <a href="https://www.meettimbadiya.dev">meettimbadiya.dev</a> ·
+  <a href="https://www.linkedin.com/in/meet-t-6b9400377/">LinkedIn</a> ·
+  <a href="mailto:meet.dev.contect@gmail.com">Email</a>
 </p>
 
-<p align="center"><sub>Designed to feel like my portfolio. Built to keep evolving.</sub></p>
+<p align="center"><sub>Building with curiosity. Learning by shipping.</sub></p>

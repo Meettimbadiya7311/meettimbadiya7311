@@ -9,8 +9,8 @@ const USER = process.argv[2] || process.env.GH_USER || "meettimbadiya7311";
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 
 const THEMES = {
-  dark: { bg: "#0f1412", fg: "#f1f5f3", muted: "#9aa8a1", empty: "#202a25", levels: ["#145c43", "#16865f", "#22b77d", "#34d399"], line: "rgba(241,245,243,.16)" },
-  light: { bg: "#f1f5f3", fg: "#0f1412", muted: "#53635b", empty: "#dce7e1", levels: ["#b7e4d1", "#78c9a7", "#36a879", "#087f5b"], line: "rgba(15,20,18,.18)" },
+  dark: { bg: "#0f1412", fg: "#f1f5f3", muted: "#a6b4ad", empty: "#18201d", levels: ["#145c43", "#16845d", "#22b77b", "#34d399"], line: "rgba(241,245,243,.16)" },
+  light: { bg: "#f1f5f3", fg: "#0f1412", muted: "#52645b", empty: "#dce7e1", levels: ["#b8e8d2", "#83d8b4", "#4bc995", "#16845d"], line: "rgba(15,20,18,.16)" },
 };
 
 async function calendar() {
@@ -181,7 +181,7 @@ ${[
   ]
     .map(([n, label], i) => stat(40 + i * 260, n, label))
     .join("")}
-<text x="${W - 40}" y="312" class="m" text-anchor="end">ONE MORE IDEA →</text>
+<text x="${W - 40}" y="312" class="m" text-anchor="end">BUILD / LEARN / SHIP →</text>
 </svg>`;
 }
 

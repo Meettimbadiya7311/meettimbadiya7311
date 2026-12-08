@@ -1,11 +1,9 @@
 {
-  "name": "meettimbadiya-github-profile",
-  "version": "1.0.0",
+  "name": "meet-github-profile-assets",
   "private": true,
-  "description": "Animated, portfolio-matched GitHub profile for Meet Timbadiya",
+  "type": "module",
   "scripts": {
-    "build:banners": "node scripts/banner.mjs",
-    "build:activity": "node scripts/activity.mjs meettimbadiya7311",
-    "build": "npm run build:banners && npm run build:activity"
+    "generate": "node scripts/activity.mjs && node scripts/banner.mjs",
+    "activity": "node scripts/activity.mjs"
   }
 }
