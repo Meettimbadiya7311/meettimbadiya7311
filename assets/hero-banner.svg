@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+<title id="title">Meet Timbadiya</title><desc id="desc">A dark emerald developer banner with animated lines.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0f1412"/><stop offset="1" stop-color="#18201d"/></linearGradient>
+  <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#34d399" stop-opacity="0"/><stop offset=".5" stop-color="#34d399"/><stop offset="1" stop-color="#34d399" stop-opacity="0"/></linearGradient>
+  <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1200" height="340" rx="22" fill="url(#bg)"/>
+<g fill="none" stroke="#34d399" stroke-opacity=".12">
+  <path d="M0 75H1200M0 135H1200M0 195H1200M0 255H1200"/>
+  <path d="M120 0V340M240 0V340M360 0V340M480 0V340M600 0V340M720 0V340M840 0V340M960 0V340M1080 0V340"/>
+</g>
+<path d="M-50 285 C170 180 250 350 470 245 S800 110 1030 215 S1190 250 1260 170" stroke="url(#line)" stroke-width="2" fill="none">
+  <animate attributeName="d" dur="9s" repeatCount="indefinite" values="M-50 285 C170 180 250 350 470 245 S800 110 1030 215 S1190 250 1260 170;M-50 235 C170 330 250 130 470 225 S800 310 1030 175 S1190 150 1260 220;M-50 285 C170 180 250 350 470 245 S800 110 1030 215 S1190 250 1260 170"/>
+</path>
+<circle cx="1010" cy="92" r="58" fill="#34d399" opacity=".06"><animate attributeName="r" values="48;68;48" dur="5s" repeatCount="indefinite"/></circle>
+<g font-family="ui-monospace, SFMono-Regular, Menlo, monospace">
+  <text x="76" y="92" fill="#34d399" font-size="15" letter-spacing="4">HELLO, WORLD — I'M</text>
+  <text x="72" y="170" fill="#f1f5f3" font-size="66" font-weight="700">MEET</text>
+  <text x="76" y="207" fill="#d1d5db" font-size="23">Timbadiya</text>
+  <rect x="76" y="232" width="46" height="3" rx="2" fill="#34d399"><animate attributeName="width" values="46;110;46" dur="3s" repeatCount="indefinite"/></rect>
+  <text x="76" y="276" fill="#9ca3af" font-size="17">SOFTWARE ENGINEERING  /  CREATIVE TECHNOLOGY</text>
+</g>
+<g transform="translate(930 142)" filter="url(#glow)">
+  <path d="M0 0h125l-18 18H18z" fill="#34d399" opacity=".12"/>
+  <text x="18" y="12" fill="#34d399" font-family="monospace" font-size="12">BUILD / LEARN / REPEAT</text>
+</g>
+</svg>

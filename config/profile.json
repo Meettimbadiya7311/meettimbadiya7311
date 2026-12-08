@@ -1,0 +1,28 @@
+{
+  "name": "Meet Timbadiya",
+  "github_username": "meettimbadiya7311",
+  "website": "https://meettimbadiya.dev",
+  "linkedin": "https://www.linkedin.com/in/meet-t-6b9400377/",
+  "headline": "Software Engineering Student | Creative Technologist",
+  "focus": [
+    "Java",
+    "Python",
+    "MySQL",
+    "AI",
+    "IoT",
+    "Digital Electronics"
+  ],
+  "theme": {
+    "background": "#0f1412",
+    "surface": "#18201d",
+    "text": "#f1f5f3",
+    "accent": "#34d399",
+    "secondary_accent": "#fb923c"
+  },
+  "featured_projects": [
+    "LearnovaX",
+    "Coinova",
+    "Dr. Circuit",
+    "ENERIX"
+  ]
+}
